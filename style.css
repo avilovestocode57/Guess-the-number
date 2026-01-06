@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap');
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+ }
+
+body {
+        /* font-family: "Inter", sans-serif; */
+        font-family: 'Press Start 2P', sans-serif;
+        background: #cc2b5e;  /* fallback for old browsers */
+        background: -webkit-linear-gradient(to right, #753a88, #cc2b5e);  /* Chrome 10-25, Safari 5.1-6 */
+        background: linear-gradient(to right, #753a88, #cc2b5e); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+        color: #343a40;
+       
+        line-height: 1;
+}
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 42px;
+}
+.container h3{
+    color: #fff;
+    font-size: 2rem;
+    line-height: 1.5;
+    
+    text-align: center;
+    width: 400px;
+}
+.mainbox{
+    background-color: rgba(255,255,255,0.4);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 64px;
+    padding-top: 24px;
+    width: 400px;
+
+}
+.header{
+    display: flex;
+    justify-content: space-around;
+    width: 350px;
+    font-size: 42px;
+    /* font-family: "Inter", sans-serif; */
+
+}
+
+.highest{
+    font-size: 0.8rem;
+    margin-bottom: 18px;
+    /* font-family: "Inter", sans-serif; */
+}
+/* .highestbox{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+} */
+span{
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+}
+button{
+    padding: 18px;
+    background-color: #343a40;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Press Start 2P', sans-serif;
+    /* background-color: #222; */
+    color: #fff;
+    font-weight: bold;
+    width: 200px;
+    font-size: 1.2rem;
+}
+button:hover{
+    cursor: pointer;
+    background-color: #495057;
+}
+.new-game{
+    width: 120px;
+    align-self: center;
+    font-size: 0.8rem;
+    background-color: #495057;
+    margin-bottom: 8px;
+    padding: 12px;
+    /* margin-bottom: 24px; */
+    /* margin-top: 10px; */
+}
+.new-game:hover{
+    background-color:#343a40;
+}
+input{
+    width: 50%;
+    font-size: 48px;
+    text-align: center;
+    padding: 8px;
+    font-family: 'Press Start 2P', sans-serif;
+    margin-bottom: 12px;
+}
+
+.comm{
+    margin-top: 32px;
+    
+}
